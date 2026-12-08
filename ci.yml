@@ -1,0 +1,36 @@
+name: verify
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python -c "from terradelta import _native; assert _native.build_type == 'Release'"
+      - run: python -m ruff check .
+      - run: cmake -S . -B build -DTD_BINDINGS=OFF -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --config Release
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - run: python -m pytest -q
+      - run: python -m terradelta demo --out data/demo
+      - run: python -m terradelta run --config configs/demo.toml --backend cpp
+      - run: python -m terradelta evaluate --config configs/demo.toml --backend python
+  python-only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]" -Ccmake.define.TD_NATIVE=OFF
+      - run: python -c "import importlib.util; assert importlib.util.find_spec('terradelta._native') is None"
+      - run: python -m pytest -q
