@@ -1,5 +1,13 @@
 # TerraDelta
 
+## Online case-study viewer
+
+The lightweight `streamlit_app.py` displays the archived Forli Sentinel-2 result, source images, class map, area calculation, region inventory and limitations. It reads the small files in `docs/verification/real_data/`, so it works from a fresh clone without downloading the large original satellite products. It is a read-only review of one completed run; it does **not** rerun the detector.
+
+To run the viewer locally after installing Streamlit, use `python -m streamlit run streamlit_app.py`. To host it on Streamlit Community Cloud, select the GitHub repository, `main` branch and `streamlit_app.py` as the entrypoint. Cloud uses the root `requirements.txt`, which installs only Streamlit. Choose Python 3.12 in Advanced settings. The full interactive local analysis remains in `app.py` and requires prepared rasters in `data/` plus the dependencies declared in `pyproject.toml`.
+
+
+
 TerraDelta measures newly inundated surface water between two historical optical observations. It aligns calibrated bands to a shared projected grid, compares NDWI and MNDWI, and exports a change map, component inventory and area estimate. Python handles raster processing and reporting. A serial C++17 extension implements the same numerical kernels as the NumPy reference.
 
 ![Actual synthetic reference output, showing a channel expanding to the right and an isolated ambiguous pixel](docs/verification/synthetic_reference.png)
