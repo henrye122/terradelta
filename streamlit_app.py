@@ -33,7 +33,7 @@ st.write(
     f"and **{after['date']}** in the studied area?"
 )
 
-one, two, three, four = st.columns(4)
+one, two, three, four = st.columns(2) + st.columns(2)
 one.metric("Candidate new water", f"{REPORT['new_water_km2']:.4f} km²")
 two.metric("Valid coverage", f"{REPORT['valid_fraction']:.2%}")
 three.metric("New-water pixels", f"{REPORT['class_counts']['2']:,}")
