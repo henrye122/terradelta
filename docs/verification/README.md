@@ -2,6 +2,24 @@
 
 ## Later Windows verification
 
+**Real-data follow-up, 9 December 2026.** Original Sentinel-2 L2A SAFE
+products from 23 April and 23 May were prepared and processed on the 20 m
+Forlì grid. The C++ run reported 141,392 valid cells (55.13%) out of 256,452,
+and 559 new-water cells (0.2236 km²) in 10 retained components. The Python
+run reported the same area, and the two class rasters had **zero cell
+mismatches**. The acquisition interval and clouds prevent treating this as
+full flood extent or an independently verified accuracy result. See the
+[case report and reviewable outputs](../real_data_case.md).
+
+**CI follow-up.** GitHub run `48180713457` passed the Python-only job but
+failed both Windows native jobs while configuring the standalone C++ target:
+CMake selected NMake and could not find `nmake`. The workflow now selects the
+Windows 2022 runner and explicitly configures the Visual Studio 2022 x64
+generator. The same configure/build/CTest sequence passed locally, including
+the `numerical_contract` test. The revised hosted workflow has not run yet;
+check its status after uploading this change. The Linux jobs in that earlier
+run did not show the same failure.
+
 After installing the 64-bit MSVC toolchain and project dependencies, the local
 Python 3.12 virtual environment loaded the native extension (`MSVC 1944 Release`).
 `python -m pytest -q` reported **34 passed in 11.34 s**, and
@@ -63,4 +81,4 @@ The suite includes georeferencing, raster export and independent-label integrati
 
 ## Historical data
 
-The Copernicus event and SAR reference observation are documented in [data sources](../data_sources.md). No optical pair or independent delineation was downloaded here. No historical test score, native speedup or full-pipeline timing is reported.
+The Copernicus event and SAR reference observation are documented in [data sources](../data_sources.md). The earlier record above had no optical pair; the 9 December 2026 case has original optical products and measured pipeline output. No independent delineation, historical accuracy score or full two-backend benchmark is reported.

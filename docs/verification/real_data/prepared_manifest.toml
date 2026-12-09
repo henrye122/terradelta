@@ -1,0 +1,32 @@
+output = "runs"
+[grid]
+crs = "EPSG:32632"
+resolution = 20.0
+aoi = [12.0, 44.18, 12.12, 44.27]
+aoi_crs = "EPSG:4326"
+[before]
+id = "S2A_MSIL2A_20230423T100551_N0510_R022_T32TQQ_20240904T214656.SAFE"
+date = "2023-04-23"
+[before.mask]
+kind = "scl"
+path = "before_SCL.tif"
+index = 1
+[before.bands]
+B02 = {path = "before_B02.tif", index = 1, scale = 0.0001, offset = -0.1}
+B03 = {path = "before_B03.tif", index = 1, scale = 0.0001, offset = -0.1}
+B04 = {path = "before_B04.tif", index = 1, scale = 0.0001, offset = -0.1}
+B08 = {path = "before_B08.tif", index = 1, scale = 0.0001, offset = -0.1}
+B11 = {path = "before_B11.tif", index = 1, scale = 0.0001, offset = -0.1}
+[after]
+id = "S2A_MSIL2A_20230523T100601_N0510_R022_T32TQQ_20240903T225103.SAFE"
+date = "2023-05-23"
+[after.mask]
+kind = "scl"
+path = "after_SCL.tif"
+index = 1
+[after.bands]
+B02 = {path = "after_B02.tif", index = 1, scale = 0.0001, offset = -0.1}
+B03 = {path = "after_B03.tif", index = 1, scale = 0.0001, offset = -0.1}
+B04 = {path = "after_B04.tif", index = 1, scale = 0.0001, offset = -0.1}
+B08 = {path = "after_B08.tif", index = 1, scale = 0.0001, offset = -0.1}
+B11 = {path = "after_B11.tif", index = 1, scale = 0.0001, offset = -0.1}

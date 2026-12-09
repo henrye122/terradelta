@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "backend": "cpp",
+  "scenes": [
+    {
+      "id": "S2A_MSIL2A_20230423T100551_N0510_R022_T32TQQ_20240904T214656.SAFE",
+      "date": "2023-04-23"
+    },
+    {
+      "id": "S2A_MSIL2A_20230523T100601_N0510_R022_T32TQQ_20240903T225103.SAFE",
+      "date": "2023-05-23"
+    }
+  ],
+  "grid": {
+    "crs": "EPSG:32632",
+    "transform": [
+      20.0,
+      0.0,
+      739440.0,
+      0.0,
+      -20.0,
+      4906580.0
+    ],
+    "resolution_m": 20.0,
+    "width": 497,
+    "height": 516,
+    "pixel_area_m2": 400.0
+  },
+  "total_pixels": 256452,
+  "valid_pixels": 141392,
+  "invalid_pixels": 115060,
+  "valid_fraction": 0.5513390420039618,
+  "parameters": {
+    "mode": "fixed",
+    "threshold": 0.0,
+    "delta_min": 0.1,
+    "epsilon": 1e-06,
+    "bins": 256,
+    "min_pixels": 5,
+    "min_area_m2": null,
+    "connectivity": 8,
+    "opening": false,
+    "closing": false
+  },
+  "threshold_decision": {
+    "threshold": 0.0,
+    "mode": "fixed",
+    "fallback": false,
+    "outside_histogram_before": 0,
+    "outside_histogram_after": 0,
+    "min_pixels": 5
+  },
+  "ndwi_outliers": {
+    "before": 0,
+    "after": 418
+  },
+  "legend": {
+    "0": "Stable non-water",
+    "1": "Persistent water",
+    "2": "New water",
+    "3": "Receded water",
+    "4": "Ambiguous",
+    "255": "Invalid"
+  },
+  "class_counts": {
+    "0": 140003,
+    "1": 444,
+    "2": 559,
+    "3": 282,
+    "4": 104,
+    "255": 115060
+  },
+  "new_water_m2": 223600.0,
+  "new_water_km2": 0.2236,
+  "new_water_percent_valid": 0.39535475840217266,
+  "invalid_area_m2": 46024000.0,
+  "valid_area_m2": 56556800.0,
+  "component_count": 10,
+  "rgb_stretch_p02_p98": [
+    [
+      0.01719634372740984,
+      0.2715229302644729
+    ],
+    [
+      0.03197549931704998,
+      0.2515334123373028
+    ],
+    [
+      0.009417187422513962,
+      0.2184968739748001
+    ]
+  ],
+  "warnings": [
+    "Joint valid coverage below 70%.",
+    "Finite NDWI outside [-1,1] retained on the shared baseline domain."
+  ],
+  "duration_seconds": {
+    "alignment": 2.106818199999907,
+    "indices": 0.015637599999990925,
+    "detection": 0.0065752999998949235,
+    "exports": 1.2804418000000624,
+    "total_before_report_write": 3.409472899999855
+  }
+}

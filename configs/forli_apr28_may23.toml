@@ -1,0 +1,18 @@
+# Real-data case: late-April baseline before the May 2023 Emilia-Romagna floods.
+# The initially proposed 13 May scene has no usable SCL pixels in this AOI.
+# prepare_public_data.py writes the derived manifest referenced below.
+case_id = "EMSR664_AOI01_apr28_may23"
+prepared_manifest = "../data/historical_apr28_may23/manifest.toml"
+place = "Forli, Emilia-Romagna, Italy"
+processing_level = "Sentinel-2 Level-2A"
+provider = "https://dataspace.copernicus.eu/"
+activation = "https://mapping.emergency.copernicus.eu/activations/EMSR664/"
+reference_observation_utc = "2023-05-17T16:56:00Z"
+before_window = ["2023-04-28", "2023-04-28"]
+after_window = ["2023-05-23", "2023-05-23"]
+
+[grid]
+crs = "EPSG:32632"
+resolution = 20.0
+aoi_crs = "EPSG:4326"
+aoi = [12.00, 44.18, 12.12, 44.27]

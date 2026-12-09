@@ -54,6 +54,8 @@ streamlit run app.py
 
 The local dashboard binds to loopback. Choose a config, change the threshold or minimum region size, and select **Run detection**. An unqualified `run` uses `auto` and warns on fallback. Manifest paths resolve relative to the TOML file. Each run prints a new directory under the configured output root. Generating the same demo again verifies its files. A different fixture needs its own directory.
 
+For the downloaded historical pair, run `.venv\Scripts\python.exe -m terradelta run --config configs\forli_apr23_may23.toml --backend cpp` from this folder. The prepared inputs must already exist in `data/historical_apr23_may23/`. See the [real-data case](docs/real_data_case.md) for exact product IDs, acquisition/preparation commands, results, evidence and limits.
+
 | Product | Interpretation |
 |---|---|
 | `before_rgb.png`, `after_rgb.png` | Same per-channel reflectance stretch, black outside joint coverage |
@@ -79,7 +81,7 @@ python -m terradelta benchmark --out results/benchmark.json
 
 CTest compiles the standalone C++ engine without Python headers or pybind11. On GCC/Clang, add `-DTD_SANITIZERS=ON` in a separate debug build for sanitizers. Benchmarking uses a release build, identical seeded inputs, one warm-up per backend and five timed runs per scope and size. Allow several minutes and temporary disk space for full GeoTIFF and PNG exports. The output includes raw seconds and the scaling/speedup plot.
 
-**Observed on this Windows machine.** A 64-bit Python 3.12 virtual environment loaded the Release MSVC extension. All 34 pytest cases and Ruff checks passed. The demo generator, Python and C++ raster pipelines, and synthetic evaluation completed. The dashboard was exercised by automated tests but has not been visually reviewed in this record. A real historical case and two-backend benchmark remain pending. Earlier environment-limited checks and the later successful checks are recorded in [verification](docs/verification/README.md).
+**Observed on this Windows machine.** A 64-bit Python 3.12 virtual environment loaded the Release MSVC extension. All 34 pytest cases and Ruff checks passed. The demo generator, Python and C++ raster pipelines, and synthetic evaluation completed. The real [Forlì case](docs/real_data_case.md) ran on original Sentinel-2 L2A products. It classified 0.2236 km² of new water within 55.13% valid coverage; Python and C++ class rasters matched cell for cell. This is an unvalidated optical change estimate with a 30-day acquisition gap. The dashboard was exercised by automated tests but has not been visually reviewed in this record. A full two-backend benchmark remains pending. Earlier environment-limited checks and the later successful checks are recorded in [verification](docs/verification/README.md).
 
 To reproduce the small experiment directly from source with Python 3.12, NumPy and Pillow already installed, use these PowerShell commands. The equivalent Linux prefix is `PYTHONPATH=src python scripts/verify_reference.py --out results/reference --timings`.
 
@@ -98,7 +100,7 @@ python scripts/verify_reference.py --out results/reference --timings
 | `app.py`, `tests/` | Local dashboard and automated tests |
 | `docs/`, `data/`, `results/` | Methods, learning material, data instructions and output contracts |
 
-Start with the [algorithms](docs/algorithms.md), [architecture](docs/architecture.md), [historical data recipe](docs/data_sources.md) or [technical report](docs/technical_report.md). The [limitations](docs/limitations.md) explain why optical coverage and label timing constrain interpretation.
+Start with the [real data case](docs/real_data_case.md), [algorithms](docs/algorithms.md), [architecture](docs/architecture.md), [historical data recipe](docs/data_sources.md) or [technical report](docs/technical_report.md). The [limitations](docs/limitations.md) explain why optical coverage and label timing constrain interpretation.
 
 **Build troubleshooting.** If the compiler is missing, use Developer PowerShell and check `where.exe cl`, or use the Python-only route. If CMake cannot locate pybind11 in a manually configured bindings build, pass `-Dpybind11_DIR=<directory printed by python -m pybind11 --cmakedir>`. If DLL loading fails, match 64-bit Python to the 64-bit compiler and reinstall in a fresh environment. The extension belongs to the same interpreter used by `python -m pip`. For missing wheels verify the Python version and index access. For a missing demo raster run the generator from this folder.
 

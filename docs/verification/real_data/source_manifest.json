@@ -1,0 +1,155 @@
+{
+  "case": {
+    "case_id": "EMSR664_AOI01_apr23_may23",
+    "prepared_manifest": "../data/historical_apr23_may23/manifest.toml",
+    "place": "Forli, Emilia-Romagna, Italy",
+    "processing_level": "Sentinel-2 Level-2A",
+    "provider": "https://dataspace.copernicus.eu/",
+    "activation": "https://mapping.emergency.copernicus.eu/activations/EMSR664/",
+    "reference_observation_utc": "2023-05-17T16:56:00Z",
+    "before_window": [
+      "2023-04-23",
+      "2023-04-23"
+    ],
+    "after_window": [
+      "2023-05-23",
+      "2023-05-23"
+    ],
+    "grid": {
+      "crs": "EPSG:32632",
+      "resolution": 20.0,
+      "aoi_crs": "EPSG:4326",
+      "aoi": [
+        12.0,
+        44.18,
+        12.12,
+        44.27
+      ]
+    }
+  },
+  "processing_level": "Sentinel-2 L2A BOA",
+  "scenes": {
+    "before": {
+      "id": "S2A_MSIL2A_20230423T100551_N0510_R022_T32TQQ_20240904T214656.SAFE",
+      "acquisition_date": "2023-04-23",
+      "provider": "https://dataspace.copernicus.eu/",
+      "metadata_sha256": "1b31d85ebf19f09b8ab2ad6490f00e3d9f7319473a5ffabe75fc2825ac3bfbf8",
+      "assets": {
+        "B02": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R10m/T32TQQ_20230423T100551_B02_10m.jp2",
+          "sha256": "5701c45d4ba05475e369d68f6c4284e43f7e6a39a8aebe3432361b5e7331030f",
+          "prepared_sha256": "e416e133ac71272fc23e3862ab341e91a86466583232972e4149a5c00688f947",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B03": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R10m/T32TQQ_20230423T100551_B03_10m.jp2",
+          "sha256": "c52d28926b8b909e8b3236dc94e03d656070892f44737c397589d51a9485de40",
+          "prepared_sha256": "258a81bdf44fa25aa546673248a4537f622fbcd673144c787136e8326ff520fd",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B04": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R10m/T32TQQ_20230423T100551_B04_10m.jp2",
+          "sha256": "d310355714a136d979346092e995885fe39ce30e1454ca03b51984e44a8638ee",
+          "prepared_sha256": "8689d3038f13258bffc6f8f630b9bf0c2536918426e7ddc7302a33f1da9624b2",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B08": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R10m/T32TQQ_20230423T100551_B08_10m.jp2",
+          "sha256": "aefeee3fc3af98b2137f751f41846e5aa49cd279bdc4727587d45d72cd4010fd",
+          "prepared_sha256": "646118c67904b5a1e211e3cbb1fffe926e7a25564e5f74d7a19b7d1afe9504a8",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B11": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R20m/T32TQQ_20230423T100551_B11_20m.jp2",
+          "sha256": "cd5abde9eba0e9b694b39f821a44be05b07c13dbcd460417946aafe0d1dfeea6",
+          "prepared_sha256": "f3b5d6ef2fee4d15aee8045950b8bee82ca2d055c7f397ed6212f2b07c18a687",
+          "resolution": "20m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "SCL": {
+          "source": "GRANULE/L2A_T32TQQ_A040917_20230423T101552/IMG_DATA/R20m/T32TQQ_20230423T100551_SCL_20m.jp2",
+          "sha256": "9bfc137171ad2424dfb3eff64a8f9eddb100dd6f2be8864e09ba5d7bf86a0ecc",
+          "prepared_sha256": "077651a03d5b9a4c5039e985d33df9cc94d76b8efb87ee3a9c63ae1c403e34b3",
+          "resolution": "20m",
+          "index": 1
+        }
+      }
+    },
+    "after": {
+      "id": "S2A_MSIL2A_20230523T100601_N0510_R022_T32TQQ_20240903T225103.SAFE",
+      "acquisition_date": "2023-05-23",
+      "provider": "https://dataspace.copernicus.eu/",
+      "metadata_sha256": "b7b1b64d66bc5a7a2042fcb46550db8cdcec6a0018eba210c9327a53f01fc55e",
+      "assets": {
+        "B02": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R10m/T32TQQ_20230523T100601_B02_10m.jp2",
+          "sha256": "d3f9c5f931eb3946477736b958fd144feb7f1062b7eba4e93c4cd6494aaad239",
+          "prepared_sha256": "943f9d3a5811f13a47b1c9a1efee07f41dcceace977f21bff1909739334faa1c",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B03": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R10m/T32TQQ_20230523T100601_B03_10m.jp2",
+          "sha256": "36da409e0b94b4b14fc8e9b87547f8b2f98275b4dd00602c48e580d9a7d7761e",
+          "prepared_sha256": "238d86fd8654b3befb4c1b2fe26a9c3a0bd05dd2cf4eb829e5cb8a26c3cdde79",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B04": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R10m/T32TQQ_20230523T100601_B04_10m.jp2",
+          "sha256": "07f431e7a95d42ac2cfc2e4c5d56a4f4d6fe2d8595228215dc37ec8a76ad25db",
+          "prepared_sha256": "b2bebf62804b2a78f1da990fcd7fb2ab7a26ef289a0b65444235de1118dae278",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B08": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R10m/T32TQQ_20230523T100601_B08_10m.jp2",
+          "sha256": "264d594a4f61b0035cc4c65ab2e8c9c8945731dd474287f438a5e98f569a765f",
+          "prepared_sha256": "f93457ee7329b72a78638f62ea7995e87369633ae99ac2480c34c90f3bdc8ba7",
+          "resolution": "10m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B11": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R20m/T32TQQ_20230523T100601_B11_20m.jp2",
+          "sha256": "cbb573433352ec13aaa02e0ef5e22d53e9133f2b319862eaccd9d12027a91fa3",
+          "prepared_sha256": "77bf0aaa7d1a5120abdf7e898d9962c35df6a4fad6bdda7971b31adc27c64d32",
+          "resolution": "20m",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "SCL": {
+          "source": "GRANULE/L2A_T32TQQ_A041346_20230523T100828/IMG_DATA/R20m/T32TQQ_20230523T100601_SCL_20m.jp2",
+          "sha256": "ff20ce507581a1ee80ad3e240a4e660484cab88eb71eb163df809108880e6fd7",
+          "prepared_sha256": "f9e1cf73d30f97f3dcaca63114689e0a50e76f2787a5f94f98f12c15bb06b6c9",
+          "resolution": "20m",
+          "index": 1
+        }
+      }
+    }
+  },
+  "attribution": "Contains modified Copernicus Sentinel data (2023).",
+  "license": "Copernicus Sentinel Data Legal Notice; retain original provider terms."
+}

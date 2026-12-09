@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "utc": "2026-12-09T22:00:14.274431+00:00",
+  "config": {
+    "path": "manifest.toml",
+    "before": {
+      "id": "S2A_MSIL2A_20230423T100551_N0510_R022_T32TQQ_20240904T214656.SAFE",
+      "date": "2023-04-23",
+      "bands": {
+        "B02": {
+          "path": "before_B02.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B03": {
+          "path": "before_B03.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B04": {
+          "path": "before_B04.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B08": {
+          "path": "before_B08.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B11": {
+          "path": "before_B11.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      },
+      "mask": {
+        "path": "before_SCL.tif",
+        "index": 1,
+        "scale": 1.0,
+        "offset": 0.0
+      },
+      "mask_kind": "scl"
+    },
+    "after": {
+      "id": "S2A_MSIL2A_20230523T100601_N0510_R022_T32TQQ_20240903T225103.SAFE",
+      "date": "2023-05-23",
+      "bands": {
+        "B02": {
+          "path": "after_B02.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B03": {
+          "path": "after_B03.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B04": {
+          "path": "after_B04.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B08": {
+          "path": "after_B08.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        },
+        "B11": {
+          "path": "after_B11.tif",
+          "index": 1,
+          "scale": 0.0001,
+          "offset": -0.1
+        }
+      },
+      "mask": {
+        "path": "after_SCL.tif",
+        "index": 1,
+        "scale": 1.0,
+        "offset": 0.0
+      },
+      "mask_kind": "scl"
+    },
+    "crs": "EPSG:32632",
+    "resolution": 20.0,
+    "output": "runs",
+    "parameters": {
+      "mode": "fixed",
+      "threshold": 0.0,
+      "delta_min": 0.1,
+      "epsilon": 1e-06,
+      "bins": 256,
+      "min_pixels": 5,
+      "min_area_m2": null,
+      "connectivity": 8,
+      "opening": false,
+      "closing": false
+    },
+    "excluded_scl": [
+      0,
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "aoi": [
+      12.0,
+      44.18,
+      12.12,
+      44.27
+    ],
+    "aoi_crs": "EPSG:4326",
+    "reference": null,
+    "reference_kind": null,
+    "seed": null
+  },
+  "sha256": {
+    "before_B02.tif": "e416e133ac71272fc23e3862ab341e91a86466583232972e4149a5c00688f947",
+    "before_B03.tif": "258a81bdf44fa25aa546673248a4537f622fbcd673144c787136e8326ff520fd",
+    "before_B04.tif": "8689d3038f13258bffc6f8f630b9bf0c2536918426e7ddc7302a33f1da9624b2",
+    "before_B08.tif": "646118c67904b5a1e211e3cbb1fffe926e7a25564e5f74d7a19b7d1afe9504a8",
+    "before_B11.tif": "f3b5d6ef2fee4d15aee8045950b8bee82ca2d055c7f397ed6212f2b07c18a687",
+    "before_SCL.tif": "077651a03d5b9a4c5039e985d33df9cc94d76b8efb87ee3a9c63ae1c403e34b3",
+    "after_B02.tif": "943f9d3a5811f13a47b1c9a1efee07f41dcceace977f21bff1909739334faa1c",
+    "after_B03.tif": "238d86fd8654b3befb4c1b2fe26a9c3a0bd05dd2cf4eb829e5cb8a26c3cdde79",
+    "after_B04.tif": "b2bebf62804b2a78f1da990fcd7fb2ab7a26ef289a0b65444235de1118dae278",
+    "after_B08.tif": "f93457ee7329b72a78638f62ea7995e87369633ae99ac2480c34c90f3bdc8ba7",
+    "after_B11.tif": "77bf0aaa7d1a5120abdf7e898d9962c35df6a4fad6bdda7971b31adc27c64d32",
+    "after_SCL.tif": "f9e1cf73d30f97f3dcaca63114689e0a50e76f2787a5f94f98f12c15bb06b6c9"
+  },
+  "rasters": {
+    "before_B02.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "before_B03.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "before_B04.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "before_B08.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "before_B11.tif": {
+      "crs": "EPSG:32632",
+      "width": 507,
+      "height": 526,
+      "transform": [
+        20.0,
+        0.0,
+        739340.0,
+        0.0,
+        -20.0,
+        4906680.0
+      ],
+      "bounds": [
+        739340.0,
+        4896160.0,
+        749480.0,
+        4906680.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "before_SCL.tif": {
+      "crs": "EPSG:32632",
+      "width": 507,
+      "height": 526,
+      "transform": [
+        20.0,
+        0.0,
+        739340.0,
+        0.0,
+        -20.0,
+        4906680.0
+      ],
+      "bounds": [
+        739340.0,
+        4896160.0,
+        749480.0,
+        4906680.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtypes": [
+        "uint8"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_B02.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_B03.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_B04.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_B08.tif": {
+      "crs": "EPSG:32632",
+      "width": 1004,
+      "height": 1044,
+      "transform": [
+        10.0,
+        0.0,
+        739390.0,
+        0.0,
+        -10.0,
+        4906640.0
+      ],
+      "bounds": [
+        739390.0,
+        4896200.0,
+        749430.0,
+        4906640.0
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_B11.tif": {
+      "crs": "EPSG:32632",
+      "width": 507,
+      "height": 526,
+      "transform": [
+        20.0,
+        0.0,
+        739340.0,
+        0.0,
+        -20.0,
+        4906680.0
+      ],
+      "bounds": [
+        739340.0,
+        4896160.0,
+        749480.0,
+        4906680.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtypes": [
+        "uint16"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    },
+    "after_SCL.tif": {
+      "crs": "EPSG:32632",
+      "width": 507,
+      "height": 526,
+      "transform": [
+        20.0,
+        0.0,
+        739340.0,
+        0.0,
+        -20.0,
+        4906680.0
+      ],
+      "bounds": [
+        739340.0,
+        4896160.0,
+        749480.0,
+        4906680.0
+      ],
+      "resolution": [
+        20.0,
+        20.0
+      ],
+      "dtypes": [
+        "uint8"
+      ],
+      "nodata": [
+        0.0
+      ],
+      "descriptions": [
+        null
+      ],
+      "band_count": 1
+    }
+  },
+  "software": {
+    "python": "3.12.10",
+    "terradelta": "1.0.0",
+    "numpy": "2.3.5",
+    "rasterio": "1.4.4",
+    "affine": "2.4.0",
+    "matplotlib": "3.10.7",
+    "streamlit": "1.51.0",
+    "GDAL": "3.10.3",
+    "PROJ": "9.6.0",
+    "compiler": "MSVC 1944",
+    "native_build_type": "Release"
+  },
+  "seed": null,
+  "git_commit": null,
+  "backend": "cpp"
+}

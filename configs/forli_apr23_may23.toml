@@ -1,0 +1,17 @@
+# Sentinel-2 L2A pair selected after local SCL checks.
+# The optical interval spans earlier May flooding and possible recession.
+case_id = "EMSR664_AOI01_apr23_may23"
+prepared_manifest = "../data/historical_apr23_may23/manifest.toml"
+place = "Forli, Emilia-Romagna, Italy"
+processing_level = "Sentinel-2 Level-2A"
+provider = "https://dataspace.copernicus.eu/"
+activation = "https://mapping.emergency.copernicus.eu/activations/EMSR664/"
+reference_observation_utc = "2023-05-17T16:56:00Z"
+before_window = ["2023-04-23", "2023-04-23"]
+after_window = ["2023-05-23", "2023-05-23"]
+
+[grid]
+crs = "EPSG:32632"
+resolution = 20.0
+aoi_crs = "EPSG:4326"
+aoi = [12.00, 44.18, 12.12, 44.27]

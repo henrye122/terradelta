@@ -16,3 +16,4 @@ results/*
 *.zip
 build-error.txt
 latest-build.txt
+/terradelta/
